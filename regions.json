@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "updated": "2026-12-28",
+ "regions": [
+  {
+   "id": "bay-area",
+   "name": "San Francisco Bay Area",
+   "file": "cameras.json",
+   "updated": "2026-12-25",
+   "bounds": [
+    37.222,
+    -122.503,
+    38.321,
+    -121.763
+   ]
+  },
+  {
+   "id": "los-angeles",
+   "name": "Los Angeles",
+   "file": "regions/los-angeles.json",
+   "updated": "2026-12-27",
+   "bounds": [
+    33.742,
+    -118.656,
+    34.31,
+    -118.189
+   ]
+  },
+  {
+   "id": "new-york-city",
+   "name": "New York City",
+   "file": "regions/new-york-city.json",
+   "updated": "2026-12-28",
+   "bounds": [
+    40.504,
+    -74.244,
+    40.91,
+    -73.706
+   ],
+   "speed_alert_m": 500
+  }
+ ]
+}
