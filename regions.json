@@ -7,6 +7,7 @@
    "name": "San Francisco Bay Area",
    "file": "cameras.json",
    "updated": "2026-12-25",
+   "camera_count": 153,
    "bounds": [
     37.222,
     -122.503,
@@ -19,6 +20,7 @@
    "name": "Los Angeles",
    "file": "regions/los-angeles.json",
    "updated": "2026-12-27",
+   "camera_count": 125,
    "bounds": [
     33.742,
     -118.656,
@@ -31,6 +33,7 @@
    "name": "New York City",
    "file": "regions/new-york-city.json",
    "updated": "2026-12-28",
+   "camera_count": 2761,
    "bounds": [
     40.504,
     -74.244,
